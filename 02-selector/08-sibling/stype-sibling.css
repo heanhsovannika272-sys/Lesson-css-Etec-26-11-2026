@@ -1,0 +1,17 @@
+/* Adjacent sibling
+tagA + tagB{
+    property: value;
+} */
+/* .box + p{
+    background-color: red;
+} */
+/* General sibling
+tagA ~ tagB{
+    property: value;
+} */
+.box ~ p{
+    background-color: red;
+}
+.no{
+    background-color: dodgerblue !important;
+}

@@ -1,0 +1,12 @@
+/* id selector 
+#id-name{
+    property: value;
+} */
+ #title{
+    color: blue;
+    background-color: aqua;
+ }
+ #text{
+    color: red;
+    background-color: rgb(205, 113, 171);
+ }

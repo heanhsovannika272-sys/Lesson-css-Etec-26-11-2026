@@ -1,0 +1,15 @@
+/* class selector
+.class-name{
+    property : value;
+} */
+ .title{
+    color: red;
+ }
+ .black{
+    color: black;
+    background-color: rgb(86, 189, 191);
+ }
+ p{
+    color: blue;
+    background-color: aqua;
+ }

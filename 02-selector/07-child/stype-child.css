@@ -1,0 +1,10 @@
+/* Child selector
+parent > child{
+    property: value;
+} */
+.box > p{
+    background-color: red;
+}
+/* div > p{
+    background-color: blue;
+} */

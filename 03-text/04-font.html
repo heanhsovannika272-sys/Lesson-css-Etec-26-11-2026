@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Font</title>
+    <style>
+        @font-face {
+            font-family: 'MyFont';
+            src: url(Anak\ Manja.ttf);
+        }
+        .text1{
+            font-weight: 900;
+        }
+        .text2{
+            font-style: italic;
+        }
+        .text3{
+            /* center,start,justify */
+            text-align: center;
+        }
+        .text4{
+            /* text-decoration: overline;
+            text-decoration: overline dashed;
+            text-decoration: overline dotted;
+            text-decoration: overline double;
+            text-decoration: overline solid;
+            text-decoration: line-through; */
+            text-decoration: underline;
+        }
+        .text5{
+            /* text-shadow: x y size color; */
+            /* text-shadow: 0.5px 0.5px 0px red,
+                         1px 1px 0px rgb(60, 205, 218); */
+
+               font-family: 'MyFont';
+               background-color: black;
+               color: blue;
+               text-shadow: 0px 0px 1px blue,
+                            0.5px 0.5px 1px blue;
+        }
+        .text6{
+            /* text-transform: lowercase;
+               text-transform: uppercase; */
+            text-transform: capitalize;
+
+        }
+        .text7{
+            letter-spacing: 5px;
+        }
+        .text8{
+            line-height: 20px;
+        }
+
+       
+    </style>
+</head>
+<body>
+    <!-- p.text${Hello eii}*8 -->
+    <p class="text1">font-weight: 900;</p>
+    <p class="text2">font-style: italic;</p>
+    <p class="text3">text-align: center;</p>
+    <p class="text4">Hello eii</p>
+    <p class="text5">text-shadow: 0px 0px 1px blue,
+                     0.5px 0.5px 1px blue;</p>
+    <p class="text6">Hello eii</p>
+    <p class="text7">letter-spacing: 5px;</p>
+    <p class="text8">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Molestias sunt dicta beatae dolorem repellendus placeat. Beatae 
+                     atque quam natus tempora officia tenetur optio ut doloremque. Ratione vitae quam vel ipsa quos ipsam maiores eius quae. Porro provident
+                     voluptatem officiis reiciendis! At iste, molestias labore maiores dolore animi laudantium sit veniam!</p>
+
+    
+</body>
+</html>
